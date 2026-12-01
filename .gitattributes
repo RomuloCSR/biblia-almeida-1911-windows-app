@@ -1,0 +1,3 @@
+# 01/12/2026: o gerador do kernel exige LF no motor e nos arquivos do kernel
+motor/motor.biblia.c text eol=lf
+kernel/** text eol=lf

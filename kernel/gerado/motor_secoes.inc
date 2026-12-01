@@ -10,7 +10,7 @@
  * Por quê: o kernel usa exatamente o mesmo código do motor nessas partes; mudou o
  *          motor, rode o gerador de novo e esta cópia acompanha.
  * Formato criado em 27/11/2026. Fonte: motor.biblia.c
- *          (SHA-256 do motor: DF46AC4D34CB59AE901864970E8F8626223E0A08877D55C4EC1CC489A2D6A891)
+ *          (SHA-256 do motor: AED205683EC3F2A602CAAF2C49F318849DC35689C1B776885A765CCAD8C410DC)
  * ============================================================================= */
 
 #define MAX_LINHA 8192
@@ -381,7 +381,11 @@ static void limpar_texto_verso(const char *origem, char *destino) {
                     if (origem[j] == ')') j++;
                 }
 
-                if (pos > 0 && destino[pos - 1] == ' ' && origem[j] == ' ') {
+                /* 01/12/2026: o espaço depois da nota também sai no começo do versículo
+                   ("**9** [^nota] E o" dava " E o") e depois de "(" ("([^nota] Falo" dava
+                   "( Falo", Rm 3:5, Ap 2:9). Só some espaço; nenhuma letra muda.
+                   Antes: if (pos > 0 && destino[pos - 1] == ' ' && origem[j] == ' ') */
+                if ((pos == 0 || destino[pos - 1] == ' ' || destino[pos - 1] == '(') && origem[j] == ' ') {
                     j++;
                 }
 

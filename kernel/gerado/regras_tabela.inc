@@ -15,7 +15,7 @@
  *          podem casar no versículo, em vez de chamar as 5398 regras uma a uma.
  * Para mudar uma regra: mude no motor.biblia.c e rode o gerador (veja LEIAME.md).
  * Formato criado em 27/11/2026. Fonte: motor.biblia.c
- *          (SHA-256 do motor: C3CD6D6A550126FDB9D4919E77669EA316DCB77711FE7778DD80342697A7AE49)
+ *          (SHA-256 do motor: AED205683EC3F2A602CAAF2C49F318849DC35689C1B776885A765CCAD8C410DC)
  * Regras: 5398 (texto 1450, início 1118, inteira 2828, sufixos 1, gerúndio 1).
  * ============================================================================= */
 
@@ -24,7 +24,7 @@
 #define BK_GERADO_ASSINATURA_TROCAS 0xf3bd7e03ea0ee6c3ull
 #define BK_GERADO_MAX_LINHA 8192
 #define BK_GERADO_TOTAL_REGRAS 5398
-#define BK_GERADO_SHA_MOTOR "C3CD6D6A550126FDB9D4919E77669EA316DCB77711FE7778DD80342697A7AE49"
+#define BK_GERADO_SHA_MOTOR "AED205683EC3F2A602CAAF2C49F318849DC35689C1B776885A765CCAD8C410DC"
 
 #ifdef R
 // 1. Padroniza apóstrofo curvo UTF-8 (’) para apóstrofo simples (')
@@ -5296,21 +5296,21 @@ R(R_TEXTO, "não suceda acaso algum desastre.", "não suceda porventura algum de
 R(R_TEXTO, "morto, disseram: Acaso nos aborrecerá", "morto, disseram: Porventura nos aborrecerá", 0) /* linha 5332 */
 /* 01-GEN 50:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "pela cauda, E estendeu sua", "pela cauda, e estendeu sua", 0) /* linha 5333 */
-/* 02-EXO 4:4: varredura AT Formulário 1943, item 49 (maiúscula no começo de p. */
+/* 02-EXO 4:4: varredura AT Formulário 1943, item 49 (maiúscula no começo de período) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_TEXTO, "Para que acaso o povo", "Para que porventura o povo", 0) /* linha 5334 */
 /* 02-EXO 13:17: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "e azul, purpura, e", "e azul, púrpura, e", 0) /* linha 5335 */
-/* 02-EXO 26:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 02-EXO 26:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_TEXTO, "para o candieiro; para", "para o candeeiro; para", 0) /* linha 5336 */
-/* 02-EXO 27:20: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+/* 02-EXO 27:20: varredura AT Dicio: candieiro = uso antigo, forma preferencial candeeiro https://www.dicio.com.br/candieiro/. */
 R(R_TEXTO, "ao Senhor; acaso farei propiciação", "ao Senhor; porventura farei propiciação", 0) /* linha 5337 */
 /* 02-EXO 32:30: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "por oferta voluntaria ao Senhor.", "por oferta voluntária ao Senhor.", 0) /* linha 5338 */
-/* 02-EXO 35:29: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+/* 02-EXO 35:29: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em ditongo crescente: várias, voluntária, Média) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_TEXTO, "mulher tiver ciumes, não", "mulher tiver ciúmes, não", 0) /* linha 5339 */
-/* 04-NUM 5:14: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+/* 04-NUM 5:14: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tônicos em hiato) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_TEXTO, "ele fez o candieiro.", "ele fez o candeeiro.", 0) /* linha 5340 */
-/* 04-NUM 8:4: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+/* 04-NUM 8:4: varredura AT Dicio: candieiro = uso antigo, forma preferencial candeeiro https://www.dicio.com.br/candieiro/. */
 R(R_TEXTO, "Acaso pouco para vós", "Porventura pouco para vós", 0) /* linha 5341 */
 /* 04-NUM 16:9: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "para que acaso não pereçais", "para que porventura não pereçais", 0) /* linha 5342 */
@@ -5346,7 +5346,7 @@ R(R_TEXTO, "para que, acaso, vos", "para que, porventura, vos", 0) /* linha 5356
 R(R_TEXTO, "há ali: acaso o Senhor", "há ali: porventura o Senhor", 0) /* linha 5357 */
 /* 06-JOS 14:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "despojos de varias cores de bordados; de varias cores bordadas", "despojos de várias cores de bordados; de várias cores bordadas", 0) /* linha 5358 */
-/* 07-JDG 5:30: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+/* 07-JDG 5:30: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em ditongo crescente: várias, voluntária, Média) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_TEXTO, "de Israel: Acaso dos egípcios,", "de Israel: Porventura dos egípcios,", 0) /* linha 5359 */
 /* 07-JDG 10:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "para que acaso homens de", "para que porventura homens de", 0) /* linha 5360 */
@@ -5366,7 +5366,7 @@ R(R_TEXTO, "Para que acaso não nos", "Para que porventura não nos", 0) /* linh
 R(R_TEXTO, "ela, para que acaso não venham", "ela, para que porventura não venham", 0) /* linha 5367 */
 /* 09-1SA 31:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "a amara, E disse-lhe Amnom:", "a amara, e disse-lhe Amnom:", 0) /* linha 5368 */
-/* 10-2SA 13:15: varredura AT Formulário 1943, item 49 (maiúscula no começo de p. */
+/* 10-2SA 13:15: varredura AT Formulário 1943, item 49 (maiúscula no começo de período) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_TEXTO, "ao rei; acaso fará o", "ao rei; porventura fará o", 0) /* linha 5369 */
 /* 10-2SA 14:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "caminhar, para que acaso não se", "caminhar, para que porventura não se", 0) /* linha 5370 */
@@ -5380,13 +5380,13 @@ R(R_TEXTO, "para que acaso não ache", "para que porventura não ache", 0) /* li
 R(R_TEXTO, "alguma viagem; acaso dorme, e", "alguma viagem; porventura dorme, e", 0) /* linha 5374 */
 /* 11-1KI 18:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "e um candieiro: e", "e um candeeiro: e", 0) /* linha 5375 */
-/* 12-2KI 4:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+/* 12-2KI 4:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial candeeiro https://www.dicio.com.br/candieiro/. */
 R(R_TEXTO, "bem, que acaso nenhum dos", "bem, que porventura nenhum dos", 0) /* linha 5376 */
 /* 12-2KI 10:23: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "ela; para que acaso não venham", "ela; para que porventura não venham", 0) /* linha 5377 */
 /* 13-1CH 10:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "província de Media, se", "província de Média, se", 0) /* linha 5378 */
-/* 15-EZR 6:2: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+/* 15-EZR 6:2: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em ditongo crescente: várias, voluntária, Média) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_TEXTO, "dizia Jó: Acaso pecaram meus", "dizia Jó: Porventura pecaram meus", 0) /* linha 5379 */
 /* 18-JOB 1:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "de que acaso te não", "de que porventura te não", 0) /* linha 5380 */
@@ -5396,7 +5396,7 @@ R(R_TEXTO, "para que acaso não te", "para que porventura não te", 0) /* linha 
 R(R_TEXTO, "altivez dos homens será humilhada:", "altivez dos varões será humilhada:", 0) /* linha 5382 */
 /* 23-ISA 2:11: volta 'varões': o 1911 distingue homens e varões. Decisão do dono. */
 R(R_TEXTO, "dos teus alaudes: os", "dos teus alaúdes: os", 0) /* linha 5383 */
-/* 23-ISA 14:11: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+/* 23-ISA 14:11: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tônicos em hiato) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_TEXTO, "Acaso o Senhor teu", "Porventura o Senhor teu", 0) /* linha 5384 */
 /* 23-ISA 37:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "ou se acaso te podes", "ou se porventura te podes", 0) /* linha 5385 */
@@ -5408,7 +5408,7 @@ R(R_TEXTO, "para que acaso não digas:", "para que porventura não digas:", 0) /
 R(R_TEXTO, "a língua? acaso não sois", "a língua? porventura não sois", 0) /* linha 5388 */
 /* 23-ISA 57:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "a luz do candieiro.", "a luz do candeeiro.", 0) /* linha 5389 */
-/* 24-JER 25:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+/* 24-JER 25:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial candeeiro https://www.dicio.com.br/candieiro/. */
 R(R_TEXTO, "Acaso ouvirão os da", "Porventura ouvirão os da", 0) /* linha 5390 */
 /* 24-JER 36:3: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "Acaso cairá a sua", "Porventura cairá a sua", 0) /* linha 5391 */
@@ -5430,7 +5430,7 @@ R(R_TEXTO, "do homem, acaso não será", "do homem, porventura não será", 0) /
 R(R_TEXTO, "pobres, se acaso houver prolongação", "pobres, se porventura houver prolongação", 0) /* linha 5399 */
 /* 27-DAN 4:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "amigo, contudo adultera, como", "amigo, contudo adúltera, como", 0) /* linha 5400 */
-/* 28-HOS 3:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 28-HOS 3:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_TEXTO, "Acaso não visitarei sobre", "Porventura não visitarei sobre", 0) /* linha 5401 */
 /* 28-HOS 4:14: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "na porta: acaso o Senhor,", "na porta: porventura o Senhor,", 0) /* linha 5402 */
@@ -5442,365 +5442,365 @@ R(R_TEXTO, "a mansidão; acaso sereis escondidos", "a mansidão; porventura sere
 R(R_TEXTO, "e Lebeu, apelidado Tadeo;", "e Lebeu, apelidado Tadeu;", 0) /* linha 5405 */
 /* 41-MAT 10:3: varredura NT idem; Marcos 3:18 já tem "Tadeu". */
 R(R_TEXTO, "pouca fé, porque duvidaste?", "pouca fé, por que duvidaste?", 0) /* linha 5406 */
-/* 41-MAT 14:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 14:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Porque transgridem os teus", "Por que transgridem os teus", 0) /* linha 5407 */
-/* 41-MAT 15:2: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 15:2: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "respondendo, disse-lhes: Porque transgredis vós", "respondendo, disse-lhes: Por que transgredis vós", 0) /* linha 5408 */
-/* 41-MAT 15:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 15:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "conhecendo-o, disse: Porque arrazoais entre", "conhecendo-o, disse: Por que arrazoais entre", 0) /* linha 5409 */
-/* 41-MAT 16:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 16:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "interrogaram, dizendo: Porque dizem então", "interrogaram, dizendo: Por que dizem então", 0) /* linha 5410 */
-/* 41-MAT 17:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 17:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "particular, disseram: Porque não podemos", "particular, disseram: Por que não podemos", 0) /* linha 5411 */
-/* 41-MAT 17:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 17:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "E, se acaso a encontra,", "E, se porventura a encontra,", 0) /* linha 5412 */
 /* 41-MAT 18:13: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "eles: Então porque mandou Moisés", "eles: Então por que mandou Moisés", 0) /* linha 5413 */
-/* 41-MAT 19:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 19:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "ele disse-lhe: Porque me chamas", "ele disse-lhe: Por que me chamas", 0) /* linha 5414 */
-/* 41-MAT 19:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 19:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "e diz-lhes: Porque estais ociosos", "e diz-lhes: Por que estais ociosos", 0) /* linha 5415 */
-/* 41-MAT 20:6: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 20:6: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "dirá: Então porque não o", "dirá: Então por que não o", 0) /* linha 5416 */
-/* 41-MAT 21:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 21:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "malícia, disse: Porque me experimentais,", "malícia, disse: Por que me experimentais,", 0) /* linha 5417 */
-/* 41-MAT 22:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 22:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "indignaram-se, dizendo: Porque se faz", "indignaram-se, dizendo: Por que se faz", 0) /* linha 5418 */
-/* 41-MAT 26:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 26:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "isto, disse-lhes: Porque afligis esta", "isto, disse-lhes: Por que afligis esta", 0) /* linha 5419 */
-/* 41-MAT 26:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 26:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "é, Deus meu, Deus meu, porque me desamparaste?", "é, Deus meu, Deus meu, por que me desamparaste?", 0) /* linha 5420 */
-/* 41-MAT 27:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 41-MAT 27:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Porque diz este assim", "Por que diz este assim", 0) /* linha 5421 */
-/* 42-MRK 2:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 2:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhes disse: Porque arrazoais sobre", "lhes disse: Por que arrazoais sobre", 0) /* linha 5422 */
-/* 42-MRK 2:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 2:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "seus discípulos: Porque come e", "seus discípulos: Por que come e", 0) /* linha 5423 */
-/* 42-MRK 2:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 2:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "e disseram-lhe: Porque jejuam os", "e disseram-lhe: Por que jejuam os", 0) /* linha 5424 */
-/* 42-MRK 2:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 2:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "disseram: Vês? porque fazem no", "disseram: Vês? por que fazem no", 0) /* linha 5425 */
-/* 42-MRK 2:24: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 2:24: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "E disse-lhes: Porque sois tão tímidos? Porque não tendes", "E disse-lhes: Por que sois tão tímidos? Por que não tendes", 0) /* linha 5426 */
-/* 42-MRK 4:40: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 4:40: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "entrando, disse-lhes: Porque vos alvoroçais", "entrando, disse-lhes: Por que vos alvoroçais", 0) /* linha 5427 */
-/* 42-MRK 5:39: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 5:39: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "que vos digo digo-as a", "que vos digo, digo-as a", 0) /* linha 5428 */
-/* 42-MRK 13:37: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cin. */
+/* 42-MRK 13:37: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. Pontuação; Bechara, Moderna Gramática Portuguesa, emprego da vírgula). */
 R(R_TEXTO, "para que acaso se não", "para que porventura se não", 0) /* linha 5429 */
 /* 42-MRK 14:2: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "é: Deus meu, Deus meu, porque me desamparaste?", "é: Deus meu, Deus meu, por que me desamparaste?", 0) /* linha 5430 */
-/* 42-MRK 15:34: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 42-MRK 15:34: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "corações, se acaso seria o", "corações, se porventura seria o", 0) /* linha 5431 */
 /* 43-LUK 3:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "e Salmon de Naasson,", "e Salmon de Naassom,", 0) /* linha 5432 */
-/* 43-LUK 3:32: varredura NT consistência interna: Mateus 1:4 e AT (5x) têm "Na. */
+/* 43-LUK 3:32: varredura NT consistência interna: Mateus 1:4 e AT (5x) têm "Naassom". */
 R(R_TEXTO, "e Naasson de Aminadab,", "e Naassom de Aminadab,", 0) /* linha 5433 */
 /* 43-LUK 3:33: varredura NT idem. */
 R(R_TEXTO, "coisas mínimas, porque estais solícitos", "coisas mínimas, por que estais solícitos", 0) /* linha 5434 */
-/* 43-LUK 12:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 12:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "E porque não julgais", "E por que não julgais", 0) /* linha 5435 */
-/* 43-LUK 12:57: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 12:57: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "acho; corta-a; porque ocupa ainda", "acho; corta-a; por que ocupa ainda", 0) /* linha 5436 */
-/* 43-LUK 13:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 13:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhe disse: Porque me chamas", "lhe disse: Por que me chamas", 0) /* linha 5437 */
-/* 43-LUK 18:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 18:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Porque não meteste pois", "Por que não meteste pois", 0) /* linha 5438 */
-/* 43-LUK 19:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 19:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "vos perguntar: Porque o soltais?", "vos perguntar: Por que o soltais?", 0) /* linha 5439 */
-/* 43-LUK 19:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 19:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhes disseram: Porque soltais o", "lhes disseram: Por que soltais o", 0) /* linha 5440 */
-/* 43-LUK 19:33: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 19:33: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "dirá: Então porque o não", "dirá: Então por que o não", 0) /* linha 5441 */
-/* 43-LUK 20:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 20:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "astúcia, disse-lhes: Porque me tentais?", "astúcia, disse-lhes: Por que me tentais?", 0) /* linha 5442 */
-/* 43-LUK 20:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 20:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "vossa paciência possui as vossas", "vossa paciência possuí as vossas", 0) /* linha 5443 */
-/* 43-LUK 21:19: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+/* 43-LUK 21:19: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm Base X (i tônico em hiato: possuí). */
 R(R_TEXTO, "lhes disseram: Porque buscais o", "lhes disseram: Por que buscais o", 0) /* linha 5444 */
-/* 43-LUK 24:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 24:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "vós, e porque estais tristes?", "vós, e por que estais tristes?", 0) /* linha 5445 */
-/* 43-LUK 24:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 24:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhes disse: Porque estais perturbados, e porque sobem tais", "lhes disse: Por que estais perturbados, e por que sobem tais", 0) /* linha 5446 */
-/* 43-LUK 24:38: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 43-LUK 24:38: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "e disseram-lhe: Porque batizas pois,", "e disseram-lhe: Por que batizas pois,", 0) /* linha 5447 */
-/* 44-JHN 1:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 1:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "a lei. Porque procurais matar-me?", "a lei. Por que procurais matar-me?", 0) /* linha 5448 */
-/* 44-JHN 7:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 7:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhes disseram: Porque o não", "lhes disseram: Por que o não", 0) /* linha 5449 */
-/* 44-JHN 7:45: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 7:45: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Porque não entendeis a", "Por que não entendeis a", 0) /* linha 5450 */
-/* 44-JHN 8:43: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 8:43: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "a verdade, porque não credes?", "a verdade, por que não credes?", 0) /* linha 5451 */
-/* 44-JHN 8:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 8:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "de si: porque o ouvis?", "de si: por que o ouvis?", 0) /* linha 5452 */
-/* 44-JHN 10:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 10:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "pedires a Deus Deus to", "pedires a Deus, Deus to", 0) /* linha 5453 */
-/* 44-JHN 11:22: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cin. */
+/* 44-JHN 11:22: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cintra, Nova Gramática do Português Contemporâneo, cap. Pontuação; Bechara, Moderna Gramática Portuguesa, emprego da vírgula). */
 R(R_TEXTO, "Porque não se vendeu", "Por que não se vendeu", 0) /* linha 5454 */
-/* 44-JHN 12:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 12:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Disse-lhe Pedro: Porque não posso", "Disse-lhe Pedro: Por que não posso", 0) /* linha 5455 */
-/* 44-JHN 13:37: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 13:37: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "ver-me-eis; e; porque vou para", "ver-me-eis; e; porquanto vou para", 0) /* linha 5456 */
 /* 44-JHN 16:17: volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
 R(R_TEXTO, "se bem, porque me feres?", "se bem, por que me feres?", 0) /* linha 5457 */
-/* 44-JHN 18:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 18:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "eles: Mulher, porque choras? Ela", "eles: Mulher, por que choras? Ela", 0) /* linha 5458 */
-/* 44-JHN 20:13: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 20:13: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Jesus: Mulher, porque choras? Quem", "Jesus: Mulher, por que choras? Quem", 0) /* linha 5459 */
-/* 44-JHN 20:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 44-JHN 20:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Homens galileus, porque estais olhando", "Homens galileus, por que estais olhando", 0) /* linha 5460 */
-/* 45-ACT 1:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 1:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Homens israelitas, porque vos maravilhais disto? Ou, porque olhais tanto", "Homens israelitas, por que vos maravilhais disto? Ou, por que olhais tanto", 0) /* linha 5461 */
-/* 45-ACT 3:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 3:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "teu servo: Porque bramaram as", "teu servo: Por que bramaram as", 0) /* linha 5462 */
-/* 45-ACT 4:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 4:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Pedro: Ananias, porque encheu Satanás", "Pedro: Ananias, por que encheu Satanás", 0) /* linha 5463 */
-/* 45-ACT 5:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 5:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "teu poder? Porque formaste este", "teu poder? Por que formaste este", 0) /* linha 5464 */
-/* 45-ACT 5:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 5:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "lhe disse: Porque é que", "lhe disse: Por que é que", 0) /* linha 5465 */
-/* 45-ACT 5:9: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 5:9: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "sois irmãos; porque vos agravais", "sois irmãos; por que vos agravais", 0) /* linha 5466 */
-/* 45-ACT 7:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 7:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "para que acaso te seja", "para que porventura te seja", 0) /* linha 5467 */
 /* 45-ACT 8:22: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "lhe dizia: Saulo, Saulo, porque me persegues?", "lhe dizia: Saulo, Saulo, por que me persegues?", 0) /* linha 5468 */
-/* 45-ACT 9:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 9:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "a causa porque estais aqui?", "a causa por que estais aqui?", 0) /* linha 5469 */
-/* 45-ACT 10:21: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 10:21: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "dizendo: Homens, porque fazeis essas", "dizendo: Homens, por que fazeis essas", 0) /* linha 5470 */
-/* 45-ACT 14:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 14:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Agora, pois, porque tentais a", "Agora, pois, por que tentais a", 0) /* linha 5471 */
-/* 45-ACT 15:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 15:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Senhor, se acaso o pudessem", "Senhor, se porventura o pudessem", 0) /* linha 5472 */
 /* 45-ACT 17:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "com duas cadeias. e lhe", "com duas cadeias, e lhe", 0) /* linha 5473 */
-/* 45-ACT 21:33: varredura NT ponto seguido de minúscula no meio da frase (erro. */
+/* 45-ACT 21:33: varredura NT ponto seguido de minúscula no meio da frase (erro de pontuação já existente no 1911). */
 R(R_TEXTO, "me dizia: Saulo, Saulo, porque me persegues?", "me dizia: Saulo, Saulo, por que me persegues?", 0) /* linha 5474 */
-/* 45-ACT 22:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 22:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "E agora porque te deténs?", "E agora por que te deténs?", 0) /* linha 5475 */
-/* 45-ACT 22:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 22:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "dizia: Saulo, Saulo, porque me persegues? Dura", "dizia: Saulo, Saulo, por que me persegues? Dura", 0) /* linha 5476 */
-/* 45-ACT 26:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 45-ACT 26:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "glória sua, porque sou ainda", "glória sua, por que sou ainda", 0) /* linha 5477 */
-/* 46-ROM 3:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 46-ROM 3:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Cristo; se acaso com ele", "Cristo; se porventura com ele", 0) /* linha 5478 */
 /* 46-ROM 8:17: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "tristeza e continua dor no", "tristeza e contínua dor no", 0) /* linha 5479 */
-/* 46-ROM 9:2: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+/* 46-ROM 9:2: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm Base XI (proparoxítonas, inclusive as aparentes em ditongo crescente: contínua, Lúcio). */
 R(R_TEXTO, "Dir-me-ás então: Porque se queixa ele ainda? Porque, quem", "Dir-me-ás então: Por que se queixa ele ainda? Porquanto, quem", 0) /* linha 5480 */
-/* 46-ROM 9:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe | volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+/* 46-ROM 9:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo) | volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
 R(R_TEXTO, "a formou: Porque me fizeste", "a formou: Por que me fizeste", 0) /* linha 5481 */
-/* 46-ROM 9:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 46-ROM 9:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Mas tu, porque julgas a teu irmão? Ou tu, também, porque desprezas a", "Mas tu, por que julgas a teu irmão? Ou tu, também, por que desprezas a", 0) /* linha 5482 */
-/* 46-ROM 14:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 46-ROM 14:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Júlia, a Nereo e a", "Júlia, a Nereu e a", 0) /* linha 5483 */
 /* 46-ROM 16:15: varredura NT idem (-eo→-eu como Alfeu, Zebedeu, Lebeu, Tadeu). */
 R(R_TEXTO, "Eu, Tercio, que esta", "Eu, Tércio, que esta", 0) /* linha 5484 */
-/* 46-ROM 16:22: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+/* 46-ROM 16:22: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm Base XI (proparoxítonas, inclusive as aparentes em ditongo crescente: contínua, Lúcio); padrão já usado em Lúcio (Rm 16:21), Tibério. */
 R(R_TEXTO, "o recebeste, porque te glorias,", "o recebeste, por que te glorias,", 0) /* linha 5485 */
-/* 47-1CO 4:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 4:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "os outros. Porque não sofreis antes a injustiça? Porque não sofreis", "os outros. Por que não sofreis antes a injustiça? Por que não sofreis", 0) /* linha 5486 */
-/* 47-1CO 6:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 6:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "sobre vós, porque não mais", "sobre vós, por que não mais", 0) /* linha 5487 */
-/* 47-1CO 9:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 9:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "outro. Pois porque há de", "outro. Pois por que há de", 0) /* linha 5488 */
-/* 47-1CO 10:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 10:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "graça participo, porque sou blasfemado", "graça participo, por que sou blasfemado", 0) /* linha 5489 */
-/* 47-1CO 10:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 10:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "ressuscitam? Pois porque se batizam", "ressuscitam? Pois por que se batizam", 0) /* linha 5490 */
-/* 47-1CO 15:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 15:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "Porque estamos nós também", "Por que estamos nós também", 0) /* linha 5491 */
-/* 47-1CO 15:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 47-1CO 15:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "como judeu, porque obrigas os", "como judeu, por que obrigas os", 0) /* linha 5492 */
-/* 49-GAL 2:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 49-GAL 2:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "a circuncisão, porque serei pois", "a circuncisão, por que serei pois", 0) /* linha 5493 */
-/* 49-GAL 5:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 49-GAL 5:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "do mundo, porque vos carregam", "do mundo, por que vos carregam", 0) /* linha 5494 */
-/* 52-COL 2:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 52-COL 2:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 R(R_TEXTO, "resistem, se acaso Deus lhes", "resistem, se porventura Deus lhes", 0) /* linha 5495 */
 /* 56-2TI 2:25: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "ao amado Filemon, nosso", "ao amado Filemom, nosso", 0) /* linha 5496 */
-/* 58-PHM 1:1: varredura NT consistência interna: o nome do livro no próprio a. */
+/* 58-PHM 1:1: varredura NT consistência interna: o nome do livro no próprio arquivo é "Filemom". */
 R(R_TEXTO, "pois que, acaso, deixada", "pois que, porventura, deixada", 0) /* linha 5497 */
 /* 59-HEB 4:1: volta 'porventura': a frase não é pergunta. Decisão do dono. */
 R(R_TEXTO, "me disse: Porque te admiras?", "me disse: Por que te admiras?", 0) /* linha 5498 */
-/* 67-REV 17:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+/* 67-REV 17:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pergunta direta/indireta (FUNAG, Manual de Redação https://funag.gov.br/manual/index.php?title=Uso_do_por_que/por_qu%C3%AA/porque/porqu%C3%AA ; Pasquale/BBC https://www.bbc.com/portuguese/articles/cllldd4q5mmo). */
 /* 01/12/2026 - palavra inteira: a forma de hoje está errada em TODAS as ocorrências da Bíblia
        (o número no fim é quantas vezes ela aparece hoje). */
 R(R_INTEIRA, "Anatema", "Anátema", 0) /* linha 5501 */
-/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "Betharan", "Betaran", 0) /* linha 5502 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "Ferezeo", "Ferezeu", 0) /* linha 5503 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "Girgaseo", "Girgaseu", 0) /* linha 5504 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "Manasses", "Manassés", 0) /* linha 5505 */
-/* 11x; varredura AT Uniformizar com a forma que o kernel já usa no res. */
+/* 11x; varredura AT Uniformizar com a forma que o kernel já usa no resto do texto. */
 R(R_INTEIRA, "Timeo", "Timeu", 0) /* linha 5506 */
-/* 1x; varredura NT ditongo tônico final escreve-se -eu (Formulário 19. */
+/* 1x; varredura NT ditongo tônico final escreve-se -eu (Formulário 1943: chapéu, céu); o kernel já fez Bartimeo→Bartimeu no MESMO versículo. */
 R(R_INTEIRA, "afarsachitas", "afarsaquitas", 0) /* linha 5507 */
-/* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "anameos", "anameus", 0) /* linha 5508 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "anatema", "anátema", 0) /* linha 5509 */
-/* 22x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 22x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "archeos", "arqueus", 0) /* linha 5510 */
-/* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+/* 1x; varredura AT Formulário 1943, itens 15 e 26 https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "archevitas", "arquevitas", 0) /* linha 5511 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "archita", "arquita", 0) /* linha 5512 */
-/* 5x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 5x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "arkeos", "arqueus", 0) /* linha 5513 */
-/* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+/* 1x; varredura AT Formulário 1943, itens 15 e 26 https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "arruine", "arruíne", 0) /* linha 5514 */
-/* 1x; varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+/* 1x; varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tônicos em hiato) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "arvadeos", "arvadeus", 0) /* linha 5515 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "asdodeo", "asdodeu", 0) /* linha 5516 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "aveos", "aveus", 0) /* linha 5517 */
-/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "becheritas", "bequeritas", 0) /* linha 5518 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "benção", "bênção", 0) /* linha 5519 */
-/* 23x; varredura AT Formulário Ortográfico 1943, Acentuação, regra 11.. */
+/* 23x; varredura AT Formulário Ortográfico 1943, Acentuação, regra 11.ª Obs. (bênção) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "caftoreos", "caftoreus", 0) /* linha 5520 */
-/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "casluchros", "caslucros", 0) /* linha 5521 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "chemarins", "quemarins", 0) /* linha 5522 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "chereteos", "quereteus", 0) /* linha 5523 */
-/* 9x; varredura AT Formulário 1943, itens 15 e 26. */
+/* 9x; varredura AT Formulário 1943, itens 15 e 26 https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "cheretitas", "queretitas", 0) /* linha 5524 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "chiprio", "cíprio", 0) /* linha 5525 */
-/* 1x; varredura NT idem Atos 11:20; Priberam. */
+/* 1x; varredura NT idem Atos 11:20; Priberam https://dicionario.priberam.org/c%C3%ADprio. */
 R(R_INTEIRA, "chiprios", "cíprios", 0) /* linha 5526 */
-/* 1x; varredura NT ch com som de k → c (Formulário Ortográfico 1943 /. */
+/* 1x; varredura NT ch com som de k → c (Formulário Ortográfico 1943 / Acordo Ortográfico 1990 (Decreto 6.583/2008) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm); Priberam https://dicionario.priberam.org/c%C3%ADprio ; Acordo Ortográfico 1990 (Decreto 6.583/2008) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm Base XI (proparoxítonas, inclusive as aparentes em ditongo crescente: contínua, Lúcio). */
 R(R_INTEIRA, "chiteos", "quiteus", 0) /* linha 5527 */
-/* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+/* 1x; varredura AT Formulário 1943, itens 15 e 26 https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "daneos", "daneus", 0) /* linha 5528 */
-/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "edumeo", "edumeu", 0) /* linha 5529 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "efrateos", "efrateus", 0) /* linha 5530 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "ekroneo", "ecroneu", 0) /* linha 5531 */
-/* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+/* 1x; varredura AT Formulário 1943, itens 15 e 26 https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "emeos", "emeus", 0) /* linha 5532 */
-/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "estaoleos", "estaoleus", 0) /* linha 5533 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "ferezeo", "ferezeu", 0) /* linha 5534 */
-/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "ferezeos", "ferezeus", 0) /* linha 5535 */
-/* 10x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 10x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "galbano", "gálbano", 0) /* linha 5536 */
-/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "gazeo", "gazeu", 0) /* linha 5537 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "gesureos", "gesureus", 0) /* linha 5538 */
-/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "geteos", "geteus", 0) /* linha 5539 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "gibleos", "gibleus", 0) /* linha 5540 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "girgaseos", "girgaseus", 0) /* linha 5541 */
-/* 5x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 5x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "hachmonita", "hacmonita", 0) /* linha 5542 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "hamateos", "hamateus", 0) /* linha 5543 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "hanochitas", "hanoquitas", 0) /* linha 5544 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "helekitas", "helequitas", 0) /* linha 5545 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "idumeas", "idumeias", 0) /* linha 5546 */
-/* 1x; varredura AT AO 1990, Base IX, 3.º (sem acento no ditongo ei/oi. */
+/* 1x; varredura AT AO 1990, Base IX, 3.º (sem acento no ditongo ei/oi de paroxítona: ideia) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "jachinitas", "jaquinitas", 0) /* linha 5547 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "jebuzeos", "jebuseus", 0) /* linha 5548 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "jerahmeleos", "jerahmeleus", 0) /* linha 5549 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "jetreos", "jetreus", 0) /* linha 5550 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "korahita", "corahita", 0) /* linha 5551 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "korahitas", "corahitas", 0) /* linha 5552 */
-/* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "lehabeos", "lehabeus", 0) /* linha 5553 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "lisonjeam", "lisonjeiam", 0) /* linha 5554 */
-/* 1x; varredura AT Conjugação de semear (eles semeiam). */
+/* 1x; varredura AT Conjugação de semear (eles semeiam) https://www.conjugacao.com.br/verbo-semear/. */
 R(R_INTEIRA, "ludeos", "ludeus", 0) /* linha 5555 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "maacateos", "maacateus", 0) /* linha 5556 */
-/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "maachatita", "maacatita", 0) /* linha 5557 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "maachatitas", "maacatitas", 0) /* linha 5558 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "machiritas", "maquiritas", 0) /* linha 5559 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "malchielitas", "malquielitas", 0) /* linha 5560 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "mecheratita", "mequeratita", 0) /* linha 5561 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "meuneos", "meuneus", 0) /* linha 5562 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "misraeos", "misraeus", 0) /* linha 5563 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "múltiplice", "multíplice", 0) /* linha 5564 */
-/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+/* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "naftuheos", "naftuheus", 0) /* linha 5565 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "nefuseos", "nefuseus", 0) /* linha 5566 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "netineos", "netineus", 0) /* linha 5567 */
-/* 18x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 18x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "patruseos", "patruseus", 0) /* linha 5568 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "peleteos", "peleteus", 0) /* linha 5569 */
-/* 7x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 7x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "puteos", "puteus", 0) /* linha 5570 */
-/* 4x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 4x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "rechabitas", "recabitas", 0) /* linha 5571 */
-/* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "rezes", "reses", 0) /* linha 5572 */
-/* 5x; varredura AT Dicionário VERO pt_BR (Hunspell do LibreOffice) ht. */
+/* 5x; varredura AT Dicionário VERO pt_BR (Hunspell do LibreOffice) https://github.com/LibreOffice/dictionaries/tree/master/pt_BR. */
 R(R_INTEIRA, "scita", "cita", 0) /* linha 5573 */
-/* 1x; varredura NT Priberam "cita: natural da Cítia". */
+/* 1x; varredura NT Priberam "cita: natural da Cítia" https://dicionario.priberam.org/cita ; mesmo padrão já aplicado (sciencia→ciência, sceptro→cetro). */
 R(R_INTEIRA, "sechenitas", "sequenitas", 0) /* linha 5574 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "semeam", "semeiam", 0) /* linha 5575 */
-/* 1x; varredura AT Conjugação de semear (eles semeiam). */
+/* 1x; varredura AT Conjugação de semear (eles semeiam) https://www.conjugacao.com.br/verbo-semear/. */
 R(R_INTEIRA, "sineos", "sineus", 0) /* linha 5576 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "suchitas", "suquitas", 0) /* linha 5577 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "sumateos", "sumateus", 0) /* linha 5578 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "susanchitas", "susanquitas", 0) /* linha 5579 */
-/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "tekoita", "tecoita", 0) /* linha 5580 */
-/* 3x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 3x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "tekoitas", "tecoitas", 0) /* linha 5581 */
-/* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+/* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph → f; sem h após c, p, r, t) + item 39 (nomes seguem as regras) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "zamzumeos", "zamzumeus", 0) /* linha 5582 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "zemareos", "zemareus", 0) /* linha 5583 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "zidonias", "zidônias", 0) /* linha 5584 */
-/* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+/* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em ditongo crescente: várias, voluntária, Média) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "zidonios", "zidônios", 0) /* linha 5585 */
-/* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+/* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em ditongo crescente: várias, voluntária, Média) https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm. */
 R(R_INTEIRA, "zifeos", "zifeus", 0) /* linha 5586 */
-/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 R(R_INTEIRA, "zorateos", "zorateus", 0) /* linha 5587 */
-/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+/* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com u: mausoléu; -eo → -eu, como filisteu) https://www.academia.org.br/nossa-lingua/formulario-ortografico. */
 #endif

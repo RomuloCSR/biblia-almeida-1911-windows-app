@@ -10,7 +10,7 @@
  * Por quê: o kernel usa exatamente o mesmo código do motor nessas partes; mudou o
  *          motor, rode o gerador de novo e esta cópia acompanha.
  * Formato criado em 27/11/2026. Fonte: motor.biblia.c
- *          (SHA-256 do motor: C3CD6D6A550126FDB9D4919E77669EA316DCB77711FE7778DD80342697A7AE49)
+ *          (SHA-256 do motor: AED205683EC3F2A602CAAF2C49F318849DC35689C1B776885A765CCAD8C410DC)
  * ============================================================================= */
 
 #define MAX_LINHA 8192

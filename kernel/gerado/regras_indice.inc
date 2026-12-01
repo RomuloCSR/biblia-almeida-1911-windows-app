@@ -10,7 +10,7 @@
  * Por quê: o kernel só visita as regras cujo 1º par já apareceu no versículo.
  *          É tabela const, pronta na compilação: nada é montado ao rodar.
  * Formato criado em 27/11/2026. Fonte: o mesmo motor de regras_tabela.inc
- *          (SHA-256 do motor: C3CD6D6A550126FDB9D4919E77669EA316DCB77711FE7778DD80342697A7AE49)
+ *          (SHA-256 do motor: AED205683EC3F2A602CAAF2C49F318849DC35689C1B776885A765CCAD8C410DC)
  * ============================================================================= */
 
 #define BK_BG(c0, c1) ((((unsigned)(c0) * 131u) + (unsigned)(c1)) & 4095u)

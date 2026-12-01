@@ -283,8 +283,11 @@ static void bk_atualizar_no_lugar(char *texto) {
 /* Versão das regras e SHA-256 do golden (teste/golden/todos_versos.golden.tsv, LF).
  * Mudou uma regra de propósito? Rode o teste com --atualizar, revise o diff do golden e
  * ponha aqui a data e o SHA novos (veja LEIAME.md). */
-#define BK_REGRAS_VERSAO "2026-11-27"
-#define BK_GOLDEN_SHA256 "C37979A1F09A0219E3A2F465DFBE8A94BD71A3ED2C90997A859DE9F5F3E3949A"
+/* 01/12/2026: correções ortográficas e gramaticais 2026 (parte 13 do motor, regras de vocabulário
+ * do dono e limpeza do espaço depois de nota). 588 versículos mudaram; antes: 2026-11-27,
+ * C37979A1F09A0219E3A2F465DFBE8A94BD71A3ED2C90997A859DE9F5F3E3949A. */
+#define BK_REGRAS_VERSAO "2026-12-01"
+#define BK_GOLDEN_SHA256 "57847BC060148653B43917E2A3EB95ADEEB251926F96787A8A37E772DFC2F5B7"
 
 int bk_api_versao(void) { return BK_API_MAIOR * 100 + BK_API_MENOR; }
 const char *bk_regras_versao(void) { return BK_REGRAS_VERSAO; }

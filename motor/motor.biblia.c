@@ -1443,10 +1443,9 @@ void atualizar_ortografia(char *texto) {
     substituir_palavra_inteira(texto, "rapariguinha", "mocinha");
     substituir_palavra_inteira(texto, "Rapariguinha", "Mocinha");
 
-    substituir_palavra_inteira(texto, "mancebo", "jovem");
-    substituir_palavra_inteira(texto, "Mancebo", "Jovem");
-    substituir_palavra_inteira(texto, "mancebos", "jovens");
-    substituir_palavra_inteira(texto, "Mancebos", "Jovens");
+    /* 01/12/2026: REMOVIDAS mancebo->jovem, Mancebo->Jovem, mancebos->jovens, Mancebos->Jovens.
+       Volta 'mancebo(s)' de 1911 em toda a Bíblia: é palavra válida hoje (Dicio) e a troca
+       é de vocabulário, não de ortografia. Decisão do dono (DECISOES-DO-DONO.md). */
 
     substituir_palavra_inteira(texto, "cachopa", "menina");
     substituir_palavra_inteira(texto, "Cachopa", "Menina");
@@ -1460,13 +1459,10 @@ void atualizar_ortografia(char *texto) {
     substituir_palavra_inteira(texto, "varões", "homens");
     substituir_palavra_inteira(texto, "Varões", "Homens");
 
-    substituir_palavra_inteira(texto, "ósculo", "beijo");
-    substituir_palavra_inteira(texto, "Ósculo", "Beijo");
-    substituir_palavra_inteira(texto, "ósculos", "beijos");
-    substituir_palavra_inteira(texto, "Ósculos", "Beijos");
-
-    substituir_palavra_inteira(texto, "lume", "luz");
-    substituir_palavra_inteira(texto, "Lume", "Luz");
+    /* 01/12/2026: REMOVIDAS ósculo->beijo, Ósculo->Beijo, ósculos->beijos, Ósculos->Beijos e
+       lume->luz, Lume->Luz. Não mudavam o texto ('osculo' só ganha o acento depois; 'lume'
+       ficava igual) e, se 'lume' passasse a casar, sairia "ao luz" (lume = fogo, Dicio).
+       Decisão do dono. O texto de hoje não muda com a remoção (conferido no diff). */
 
     substituir_palavra_inteira(texto, "púcaro", "jarro");
     substituir_palavra_inteira(texto, "Púcaro", "Jarro");
@@ -1478,10 +1474,11 @@ void atualizar_ortografia(char *texto) {
     substituir_palavra_inteira(texto, "azorrague", "chicote");
     substituir_palavra_inteira(texto, "Azorrague", "Chicote");
     substituir_palavra_inteira(texto, "azorragues", "chicotes");
-    substituir_palavra_inteira(texto, "alfaias", "utensílios");
+    /* 01/12/2026: REMOVIDA alfaias->utensílios. Volta 'alfaias' (bens da casa; Dicio). Decisão do dono. */
     substituir_palavra_inteira(texto, "algibeira", "bolso");
     substituir_palavra_inteira(texto, "algibeiras", "bolsos");
-    substituir_palavra_inteira(texto, "postigo", "janela");
+    /* 01/12/2026: REMOVIDA postigo->janela. Volta ao 1911; 'postigo' é portinha, não janela
+       (Priberam, Dicio). Êx 21:6. Decisão do dono. */
     substituir_palavra_inteira(texto, "regato", "riacho");
     substituir_palavra_inteira(texto, "regatos", "riachos");
     substituir_palavra_inteira(texto, "verdugo", "carrasco");
@@ -1490,8 +1487,8 @@ void atualizar_ortografia(char *texto) {
     substituir_palavra_inteira(texto, "Físico", "Médico");
     substituir_palavra_inteira(texto, "outrossim", "também");
     substituir_palavra_inteira(texto, "Outrossim", "Também");
-    substituir_palavra_inteira(texto, "sobremaneira", "muito");
-    substituir_palavra_inteira(texto, "Sobremaneira", "Muito");
+    /* 01/12/2026: REMOVIDAS sobremaneira->muito e Sobremaneira->Muito. Volta 'sobremaneira'
+       (= além da medida; 'muito' enfraquece e confundia 2 Sm 12:14). Decisão do dono. */
     substituir_palavra_inteira(texto, "amiúde", "frequentemente");
     substituir_palavra_inteira(texto, "Amiúde", "Frequentemente");
     substituir_palavra_inteira(texto, "porventura", "acaso");
@@ -1562,8 +1559,8 @@ void atualizar_ortografia(char *texto) {
  substituir_inicio_palavra(texto, "ante-hontem", "anteontem");
  substituir_inicio_palavra(texto, "Hespanha", "Espanha");
  substituir_palavra_inteira(texto, "alumia", "ilumina");
- substituir_palavra_inteira(texto, "expurga-me", "limpa-me");
- substituir_palavra_inteira(texto, "assenhoreiem", "tomem posse");
+ /* 01/12/2026: REMOVIDAS expurga-me->limpa-me (Sl 19:12) e assenhoreiem->tomem posse (Sl 19:13;
+    sobrava o 'se': "se não tomem posse"). Voltam ao 1911. Decisão do dono. */
 
  // 12.3 Nomes próprios e gentílicos bíblicos padronizados
  substituir_inicio_palavra(texto, "Zebedeo", "Zebedeu");
@@ -4072,7 +4069,8 @@ void atualizar_ortografia(char *texto) {
         static const struct { const char *antigo; const char *novo; int inteira; } revisao[] = {
     {"Eis que veem dias", "Eis que vêm dias", 0}, {"eis que veem dias", "eis que vêm dias", 0},
     {"capiteis", "capitéis", 1},
-    {"e as suas utensílios em casa, não desça a tomá-las; e,", "e os seus utensílios em casa, não desça a tomá-los; e,", 0},
+    /* 01/12/2026: removida a concordância de Lc 17:31 ("as suas utensílios" -> "os seus"): sem a
+       troca alfaias->utensílios o 1911 "as suas alfaias ... tomá-las" volta inteiro. Decisão do dono. */
     {"Porque eis que dias veem, diz o Senhor, em", "Porque eis que dias vêm, diz o Senhor, em", 0},
     {"deleitando-se seus enganos, em ainda que", "deleitando-se em seus enganos, ainda que", 0},
     {"disse-lhe: Porque não fizeste inquirição", "disse-lhe: Por que não fizeste inquirição", 0},
@@ -4088,7 +4086,7 @@ void atualizar_ortografia(char *texto) {
     {"isso eis que dias veem, diz o Senhor,", "isso eis que dias vêm, diz o Senhor,", 0},
     {"oferecia oferta voluntaria ao Senhor:", "oferecia oferta voluntária ao Senhor:", 0},
     {"subsistirá, nem tão pouco acontecerá.", "subsistirá, nem tampouco acontecerá.", 0},
-    {"alguma das vossas utensílios; porque", "alguma dos vossos utensílios; porque", 0},
+    /* 01/12/2026: removida a concordância de Gn 45:20 ("das vossas utensílios"): volta "das vossas alfaias". */
     {"coração: Porque me sobrevieram estas", "coração: Por que me sobrevieram estas", 0},
     {"Deus, porque me desamparaste? porque", "Deus, por que me desamparaste? porque", 0},
     {"oferta voluntaria de holocaustos, ou", "oferta voluntária de holocaustos, ou", 0},
@@ -4223,7 +4221,8 @@ void atualizar_ortografia(char *texto) {
     {"virados para traz, cobriram", "virados para trás, cobriram", 0},
     {"agora, nem tão pouco há de", "agora, nem tampouco há de", 0},
     {"apanhar a preza: e devorou", "apanhar a presa: e devorou", 0},
-    {"coração voluntariamente se", "coração voluntáriamente se", 0},
+    /* 01/12/2026: removida "coração voluntariamente se" -> "voluntáriamente" (Êx 35:29). Derivado em
+       -mente não leva acento (Lei 5.765/1971); o 1911 já estava certo. Varredura AT, CERTO. */
     {"de varias concupiscências;", "de várias concupiscências;", 0},
     {"de, encurvando me, desatar", "de, encurvando-me, desatar", 0},
     {"depois pacifica, moderada,", "depois pacífica, moderada,", 0},
@@ -4282,7 +4281,7 @@ void atualizar_ortografia(char *texto) {
     {"juízos. Porque prospera o", "juízos. Por que prospera o", 0},
     {"manjares dos ciumes, porá", "manjares dos ciúmes, porá", 0},
     {"manjares, duas dizimas de", "manjares, duas dízimas de", 0},
-    {"Misma, e De uma, e Masca,", "Misma, e Dumá, e Masca,", 0},
+    {"Misma, e De uma, e Masca,", "Misma, e Duma, e Masca,", 0},   /* 01/12/2026: era "Dumá"; o 1911 tem "Duma" (1Cr 1:30). Varredura AT, CERTO. */
     {"Misma, e De uma, e Massa,", "Misma, e Duma, e Massa,", 0},
     {"Nem tão pouco apresenteis", "Nem tampouco apresenteis", 0},
     {"nem tão pouco derramareis", "nem tampouco derramareis", 0},
@@ -4357,7 +4356,8 @@ void atualizar_ortografia(char *texto) {
     {"e a continua oferta dos", "e a contínua oferta dos", 0},
     {"e apiedar-me-hei deles.", "e apiedar-me-ei deles.", 0},
     {"E porque me não perdoas", "E por que me não perdoas", 0},
-    {"errei grandissimamente.", "errei grandíssimamente.", 0},
+    /* 01/12/2026: removida "errei grandissimamente." -> "grandíssimamente." (1Sm 26:21). Derivado em
+       -mente não leva acento (Lei 5.765/1971); o 1911 já estava certo. Varredura AT, CERTO. */
     {"espírito se angústia em", "espírito se angustia em", 0},
     {"espirituais em os ares.", "espirituais nos ares.", 0},
     {"estranha distilam favos", "estranha destilam favos", 0},
@@ -4381,7 +4381,7 @@ void atualizar_ortografia(char *texto) {
     {"profetas virão para ti,", "profetas viram para ti,", 0},
     {"quando hei-de trabalhar", "quando hei de trabalhar", 0},
     {"que retem violentamente", "que retém violentamente", 0},
-    {"roubar as utensílios do", "roubar os utensílios do", 0},
+    /* 01/12/2026: removida a concordância de Mc 3:27 ("as utensílios"): volta "as alfaias". */
     {"Senhor: porque pois não", "Senhor: por que pois não", 0},
     {"também fábrica dele uma", "também fabrica dele uma", 0},
     {"tempos porque, os que o", "tempos por que, os que o", 0},
@@ -4861,7 +4861,7 @@ void atualizar_ortografia(char *texto) {
     {"não ás de dizer", "não hás de dizer", 0},
     {"Nem tão pouco é", "Nem tampouco é", 0},
     {"nem tão pouco o", "nem tampouco o", 0},
-    {"ou ao janela, e", "ou à janela, e", 0},
+    /* 01/12/2026: removida a concordância de Êx 21:6 ("ao janela" -> "à janela"): volta "ao postigo". */
     {"Pai, possui por", "Pai, possuí por", 0},
     {"Pela benção dos", "Pela bênção dos", 0},
     {"Pois que? Somos", "Pois quê? Somos", 0},
@@ -4985,7 +4985,8 @@ void atualizar_ortografia(char *texto) {
     {"de purpura e", "de púrpura e", 0},
     {"de rubins, e", "de rubis, e", 0},
     {"do peço, que", "do poço, que", 0},
-    {"E Hamã disse", "E Hámã disse", 0},
+    /* 01/12/2026: removida "E Hamã disse" -> "E Hámã disse" (Et 3:8). O til já marca a tônica
+       (Formulário 1943); as outras 44 vezes são "Hamã". Varredura AT, CERTO. */
     {"e o outra da", "e o outro da", 0},
     {"ele retem as", "ele retém as", 0},
     {"em purpura e", "em púrpura e", 0},
@@ -5293,6 +5294,297 @@ void atualizar_ortografia(char *texto) {
             }
     }
     converter_infinitivo_lusitano_para_gerundio(texto);
+
+    /* =========================================================================
+       13. CORREÇÕES ORTOGRÁFICAS E GRAMATICAIS 2026 - aplicadas em 01/12/2026
+       Regra do dono: "nós estamos aqui para seguir o que temos de padrão para Correção
+       Ortográfica e Gramatical 2026 só isso." Na dúvida, fica a ARC-1911. Nada de
+       sinônimo nem de frase reescrita: só a grafia e a gramática da própria palavra.
+       Fontes: Acordo Ortográfico de 1990 (Decreto 6.583/2008), Formulário Ortográfico
+       de 1943 (ABL), Lei 5.765/1971, Dicio e Priberam.
+       De onde vem cada regra:
+         - linhas CERTO de Biblia-ARC1911-varredura\AT\correcoes-AT.csv e NT\correcoes-NT.csv;
+         - DECISOES-DO-DONO.md (vocabulário): 'porquanto' volta em 5 versos, 'varões' em
+           Is 2:11 e 'porventura' nas 81 frases que não são pergunta (lista do revisor Opus).
+       Ficam no FIM e usam a forma de HOJE como "antigo" (as regras de cima rodam antes).
+       Trecho com 4 a 6 palavras de contexto: homógrafos e 'porque' -> 'por que' em
+       pergunta direta (nenhum 'porque' causal muda). Palavra inteira: só quando a forma
+       de hoje está errada em todas as vezes que aparece na Bíblia.
+       Não entrou nada das DÚVIDAS dos relatórios (Benjamin, astarots, rubins etc.).
+       ========================================================================= */
+    substituir_texto(texto, "minha serva; acaso terei filhos", "minha serva; porventura terei filhos");   /* 01-GEN 16:2: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "e disse: Acaso se acharão", "e disse: Porventura se acharão");   /* 01-GEN 18:29: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ainda falar: Acaso se acharão", "ainda falar: Porventura se acharão");   /* 01-GEN 18:30: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ao Senhor: Acaso se acharão", "ao Senhor: Porventura se acharão");   /* 01-GEN 18:31: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "vez falo: Acaso se acharão", "vez falo: Porventura se acharão");   /* 01-GEN 18:32: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não me", "para que porventura não me");   /* 01-GEN 19:19: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "o servo: Acaso não quererá", "o servo: Porventura não quererá");   /* 01-GEN 24:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "meu senhor: Acaso não me", "meu senhor: Porventura não me");   /* 01-GEN 24:39: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso (dizia ele)", "para que porventura (dizia ele)");   /* 01-GEN 26:7: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "que eu acaso não morra", "que eu porventura não morra");   /* 01-GEN 26:9: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Acaso me apalpará o", "Porventura me apalpará o");   /* 01-GEN 27:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "comigo, se acaso me não", "comigo, se porventura me não");   /* 01-GEN 31:31: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "temo, que acaso não venha,", "temo, que porventura não venha,");   /* 01-GEN 32:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "sua face; acaso aceitará a", "sua face; porventura aceitará a");   /* 01-GEN 32:20: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Para que acaso não morra", "Para que porventura não morra");   /* 01-GEN 38:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não venhamos", "para que porventura não venhamos");   /* 01-GEN 38:23: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "não suceda acaso algum desastre.", "não suceda porventura algum desastre.");   /* 01-GEN 42:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "morto, disseram: Acaso nos aborrecerá", "morto, disseram: Porventura nos aborrecerá");   /* 01-GEN 50:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "pela cauda, E estendeu sua", "pela cauda, e estendeu sua");   /* 02-EXO 4:4: varredura AT Formulário 1943, item 49 (maiúscula no começo de p. */
+    substituir_texto(texto, "Para que acaso o povo", "Para que porventura o povo");   /* 02-EXO 13:17: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "e azul, purpura, e", "e azul, púrpura, e");   /* 02-EXO 26:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_texto(texto, "para o candieiro; para", "para o candeeiro; para");   /* 02-EXO 27:20: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+    substituir_texto(texto, "ao Senhor; acaso farei propiciação", "ao Senhor; porventura farei propiciação");   /* 02-EXO 32:30: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "por oferta voluntaria ao Senhor.", "por oferta voluntária ao Senhor.");   /* 02-EXO 35:29: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+    substituir_texto(texto, "mulher tiver ciumes, não", "mulher tiver ciúmes, não");   /* 04-NUM 5:14: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+    substituir_texto(texto, "ele fez o candieiro.", "ele fez o candeeiro.");   /* 04-NUM 8:4: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+    substituir_texto(texto, "Acaso pouco para vós", "Porventura pouco para vós");   /* 04-NUM 16:9: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não pereçais", "para que porventura não pereçais");   /* 04-NUM 16:26: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Para que acaso também nos", "Para que porventura também nos");   /* 04-NUM 16:34: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso eu não", "para que porventura eu não");   /* 04-NUM 20:18: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "que eu; acaso o poderei", "que eu; porventura o poderei");   /* 04-NUM 22:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "agora, amaldiçoa-mo; acaso poderei pelejar", "agora, amaldiçoa-mo; porventura poderei pelejar");   /* 04-NUM 22:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "eu irei; acaso o Senhor", "eu irei; porventura o Senhor");   /* 04-NUM 23:3: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "outro lugar: acaso bem parecerá", "outro lugar: porventura bem parecerá");   /* 04-NUM 23:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "sua família, porque não teve", "sua família, porquanto não teve");   /* 04-NUM 27:4: volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+    substituir_texto(texto, "Para que, acaso, havendo", "Para que, porventura, havendo");   /* 05-DEU 8:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "vá, e torne-se à sua casa, para que acaso não morra na peleja e algum outro a", "vá, e torne-se à sua casa, para que porventura não morra na peleja e algum outro a");   /* 05-DEU 20:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "vá, e torne-se à sua casa, para que acaso não morra na peleja e algum outro o", "vá, e torne-se à sua casa, para que porventura não morra na peleja e algum outro o");   /* 05-DEU 20:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "vá, e torne-se à sua casa, para que acaso não morra na peleja e algum outro homem", "vá, e torne-se à sua casa, para que porventura não morra na peleja e algum outro homem");   /* 05-DEU 20:7: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que, acaso, se", "para que, porventura, se");   /* 05-DEU 25:3: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "estes males, porque o meu", "estes males, porquanto o meu");   /* 05-DEU 31:17: volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+    substituir_texto(texto, "para que, acaso, vos", "para que, porventura, vos");   /* 06-JOS 2:16: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "há ali: acaso o Senhor", "há ali: porventura o Senhor");   /* 06-JOS 14:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "despojos de varias cores de bordados; de varias cores bordadas", "despojos de várias cores de bordados; de várias cores bordadas");   /* 07-JDG 5:30: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+    substituir_texto(texto, "de Israel: Acaso dos egípcios,", "de Israel: Porventura dos egípcios,");   /* 07-JDG 10:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso homens de", "para que porventura homens de");   /* 07-JDG 18:25: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não venhais", "para que porventura não venhais");   /* 09-1SA 4:9: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "de Israel: acaso aliviará a", "de Israel: porventura aliviará a");   /* 09-1SA 6:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso meu pai", "para que porventura meu pai");   /* 09-1SA 9:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "agora lá; acaso nos mostrará", "agora lá; porventura nos mostrará");   /* 09-1SA 9:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "destes incircuncisos; acaso obrará o", "destes incircuncisos; porventura obrará o");   /* 09-1SA 14:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Para que acaso não nos", "Para que porventura não nos");   /* 09-1SA 27:11: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ela, para que acaso não venham", "ela, para que porventura não venham");   /* 09-1SA 31:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "a amara, E disse-lhe Amnom:", "a amara, e disse-lhe Amnom:");   /* 10-2SA 13:15: varredura AT Formulário 1943, item 49 (maiúscula no começo de p. */
+    substituir_texto(texto, "ao rei; acaso fará o", "ao rei; porventura fará o");   /* 10-2SA 14:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "caminhar, para que acaso não se", "caminhar, para que porventura não se");   /* 10-2SA 15:14: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Acaso o Senhor olhará", "Porventura o Senhor olhará");   /* 10-2SA 16:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "de Israel: Porque o rei", "de Israel: Porquanto o rei");   /* 10-2SA 19:42: volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não ache", "para que porventura não ache");   /* 10-2SA 20:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "alguma viagem; acaso dorme, e", "alguma viagem; porventura dorme, e");   /* 11-1KI 18:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "e um candieiro: e", "e um candeeiro: e");   /* 12-2KI 4:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+    substituir_texto(texto, "bem, que acaso nenhum dos", "bem, que porventura nenhum dos");   /* 12-2KI 10:23: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ela; para que acaso não venham", "ela; para que porventura não venham");   /* 13-1CH 10:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "província de Media, se", "província de Média, se");   /* 15-EZR 6:2: varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+    substituir_texto(texto, "dizia Jó: Acaso pecaram meus", "dizia Jó: Porventura pecaram meus");   /* 18-JOB 1:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "de que acaso te não", "de que porventura te não");   /* 18-JOB 36:18: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não te", "para que porventura não te");   /* 20-PRO 25:16: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "altivez dos homens será humilhada:", "altivez dos varões será humilhada:");   /* 23-ISA 2:11: volta 'varões': o 1911 distingue homens e varões. Decisão do dono. */
+    substituir_texto(texto, "dos teus alaudes: os", "dos teus alaúdes: os");   /* 23-ISA 14:11: varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+    substituir_texto(texto, "Acaso o Senhor teu", "Porventura o Senhor teu");   /* 23-ISA 37:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ou se acaso te podes", "ou se porventura te podes");   /* 23-ISA 47:12: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não dissesses:", "para que porventura não dissesses:");   /* 23-ISA 48:5: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "para que acaso não digas:", "para que porventura não digas:");   /* 23-ISA 48:7: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "a língua? acaso não sois", "a língua? porventura não sois");   /* 23-ISA 57:4: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "a luz do candieiro.", "a luz do candeeiro.");   /* 24-JER 25:10: varredura AT Dicio: candieiro = uso antigo, forma preferencial. */
+    substituir_texto(texto, "Acaso ouvirão os da", "Porventura ouvirão os da");   /* 24-JER 36:3: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "Acaso cairá a sua", "Porventura cairá a sua");   /* 24-JER 36:7: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "caldeus; que acaso me entreguem", "caldeus; que porventura me entreguem");   /* 24-JER 38:19: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "E disseram-lhe: Acaso bem sabes", "E disseram-lhe: Porventura bem sabes");   /* 24-JER 40:14: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "sua dor, acaso sarará.", "sua dor, porventura sarará.");   /* 24-JER 51:8: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "E para que acaso não se", "E para que porventura não se");   /* 24-JER 51:46: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "pó, dizendo: Acaso haverá esperança.", "pó, dizendo: Porventura haverá esperança.");   /* 25-LAM 3:29: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "te enviara, acaso não te", "te enviara, porventura não te");   /* 26-EZK 3:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "do homem, acaso não será", "do homem, porventura não será");   /* 26-EZK 24:25: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "pobres, se acaso houver prolongação", "pobres, se porventura houver prolongação");   /* 27-DAN 4:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "amigo, contudo adultera, como", "amigo, contudo adúltera, como");   /* 28-HOS 3:1: varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_texto(texto, "Acaso não visitarei sobre", "Porventura não visitarei sobre");   /* 28-HOS 4:14: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "na porta: acaso o Senhor,", "na porta: porventura o Senhor,");   /* 30-AMO 5:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "teu Deus; acaso Deus se", "teu Deus; porventura Deus se");   /* 32-JON 1:6: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "a mansidão; acaso sereis escondidos", "a mansidão; porventura sereis escondidos");   /* 36-ZEP 2:3: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "e Lebeu, apelidado Tadeo;", "e Lebeu, apelidado Tadeu;");   /* 41-MAT 10:3: varredura NT idem; Marcos 3:18 já tem "Tadeu". */
+    substituir_texto(texto, "pouca fé, porque duvidaste?", "pouca fé, por que duvidaste?");   /* 41-MAT 14:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Porque transgridem os teus", "Por que transgridem os teus");   /* 41-MAT 15:2: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "respondendo, disse-lhes: Porque transgredis vós", "respondendo, disse-lhes: Por que transgredis vós");   /* 41-MAT 15:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "conhecendo-o, disse: Porque arrazoais entre", "conhecendo-o, disse: Por que arrazoais entre");   /* 41-MAT 16:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "interrogaram, dizendo: Porque dizem então", "interrogaram, dizendo: Por que dizem então");   /* 41-MAT 17:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "particular, disseram: Porque não podemos", "particular, disseram: Por que não podemos");   /* 41-MAT 17:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "E, se acaso a encontra,", "E, se porventura a encontra,");   /* 41-MAT 18:13: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "eles: Então porque mandou Moisés", "eles: Então por que mandou Moisés");   /* 41-MAT 19:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "ele disse-lhe: Porque me chamas", "ele disse-lhe: Por que me chamas");   /* 41-MAT 19:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "e diz-lhes: Porque estais ociosos", "e diz-lhes: Por que estais ociosos");   /* 41-MAT 20:6: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "dirá: Então porque não o", "dirá: Então por que não o");   /* 41-MAT 21:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "malícia, disse: Porque me experimentais,", "malícia, disse: Por que me experimentais,");   /* 41-MAT 22:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "indignaram-se, dizendo: Porque se faz", "indignaram-se, dizendo: Por que se faz");   /* 41-MAT 26:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "isto, disse-lhes: Porque afligis esta", "isto, disse-lhes: Por que afligis esta");   /* 41-MAT 26:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "é, Deus meu, Deus meu, porque me desamparaste?", "é, Deus meu, Deus meu, por que me desamparaste?");   /* 41-MAT 27:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Porque diz este assim", "Por que diz este assim");   /* 42-MRK 2:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhes disse: Porque arrazoais sobre", "lhes disse: Por que arrazoais sobre");   /* 42-MRK 2:8: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "seus discípulos: Porque come e", "seus discípulos: Por que come e");   /* 42-MRK 2:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "e disseram-lhe: Porque jejuam os", "e disseram-lhe: Por que jejuam os");   /* 42-MRK 2:18: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "disseram: Vês? porque fazem no", "disseram: Vês? por que fazem no");   /* 42-MRK 2:24: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "E disse-lhes: Porque sois tão tímidos? Porque não tendes", "E disse-lhes: Por que sois tão tímidos? Por que não tendes");   /* 42-MRK 4:40: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "entrando, disse-lhes: Porque vos alvoroçais", "entrando, disse-lhes: Por que vos alvoroçais");   /* 42-MRK 5:39: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "que vos digo digo-as a", "que vos digo, digo-as a");   /* 42-MRK 13:37: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cin. */
+    substituir_texto(texto, "para que acaso se não", "para que porventura se não");   /* 42-MRK 14:2: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "é: Deus meu, Deus meu, porque me desamparaste?", "é: Deus meu, Deus meu, por que me desamparaste?");   /* 42-MRK 15:34: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "corações, se acaso seria o", "corações, se porventura seria o");   /* 43-LUK 3:15: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "e Salmon de Naasson,", "e Salmon de Naassom,");   /* 43-LUK 3:32: varredura NT consistência interna: Mateus 1:4 e AT (5x) têm "Na. */
+    substituir_texto(texto, "e Naasson de Aminadab,", "e Naassom de Aminadab,");   /* 43-LUK 3:33: varredura NT idem. */
+    substituir_texto(texto, "coisas mínimas, porque estais solícitos", "coisas mínimas, por que estais solícitos");   /* 43-LUK 12:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "E porque não julgais", "E por que não julgais");   /* 43-LUK 12:57: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "acho; corta-a; porque ocupa ainda", "acho; corta-a; por que ocupa ainda");   /* 43-LUK 13:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhe disse: Porque me chamas", "lhe disse: Por que me chamas");   /* 43-LUK 18:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Porque não meteste pois", "Por que não meteste pois");   /* 43-LUK 19:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "vos perguntar: Porque o soltais?", "vos perguntar: Por que o soltais?");   /* 43-LUK 19:31: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhes disseram: Porque soltais o", "lhes disseram: Por que soltais o");   /* 43-LUK 19:33: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "dirá: Então porque o não", "dirá: Então por que o não");   /* 43-LUK 20:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "astúcia, disse-lhes: Porque me tentais?", "astúcia, disse-lhes: Por que me tentais?");   /* 43-LUK 20:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "vossa paciência possui as vossas", "vossa paciência possuí as vossas");   /* 43-LUK 21:19: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+    substituir_texto(texto, "lhes disseram: Porque buscais o", "lhes disseram: Por que buscais o");   /* 43-LUK 24:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "vós, e porque estais tristes?", "vós, e por que estais tristes?");   /* 43-LUK 24:17: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhes disse: Porque estais perturbados, e porque sobem tais", "lhes disse: Por que estais perturbados, e por que sobem tais");   /* 43-LUK 24:38: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "e disseram-lhe: Porque batizas pois,", "e disseram-lhe: Por que batizas pois,");   /* 44-JHN 1:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "a lei. Porque procurais matar-me?", "a lei. Por que procurais matar-me?");   /* 44-JHN 7:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhes disseram: Porque o não", "lhes disseram: Por que o não");   /* 44-JHN 7:45: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Porque não entendeis a", "Por que não entendeis a");   /* 44-JHN 8:43: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "a verdade, porque não credes?", "a verdade, por que não credes?");   /* 44-JHN 8:46: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "de si: porque o ouvis?", "de si: por que o ouvis?");   /* 44-JHN 10:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "pedires a Deus Deus to", "pedires a Deus, Deus to");   /* 44-JHN 11:22: varredura NT Vírgula para termo deslocado/retomado (Cunha & Cin. */
+    substituir_texto(texto, "Porque não se vendeu", "Por que não se vendeu");   /* 44-JHN 12:5: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Disse-lhe Pedro: Porque não posso", "Disse-lhe Pedro: Por que não posso");   /* 44-JHN 13:37: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "ver-me-eis; e; porque vou para", "ver-me-eis; e; porquanto vou para");   /* 44-JHN 16:17: volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+    substituir_texto(texto, "se bem, porque me feres?", "se bem, por que me feres?");   /* 44-JHN 18:23: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "eles: Mulher, porque choras? Ela", "eles: Mulher, por que choras? Ela");   /* 44-JHN 20:13: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Jesus: Mulher, porque choras? Quem", "Jesus: Mulher, por que choras? Quem");   /* 44-JHN 20:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Homens galileus, porque estais olhando", "Homens galileus, por que estais olhando");   /* 45-ACT 1:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Homens israelitas, porque vos maravilhais disto? Ou, porque olhais tanto", "Homens israelitas, por que vos maravilhais disto? Ou, por que olhais tanto");   /* 45-ACT 3:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "teu servo: Porque bramaram as", "teu servo: Por que bramaram as");   /* 45-ACT 4:25: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Pedro: Ananias, porque encheu Satanás", "Pedro: Ananias, por que encheu Satanás");   /* 45-ACT 5:3: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "teu poder? Porque formaste este", "teu poder? Por que formaste este");   /* 45-ACT 5:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "lhe disse: Porque é que", "lhe disse: Por que é que");   /* 45-ACT 5:9: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "sois irmãos; porque vos agravais", "sois irmãos; por que vos agravais");   /* 45-ACT 7:26: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "para que acaso te seja", "para que porventura te seja");   /* 45-ACT 8:22: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "lhe dizia: Saulo, Saulo, porque me persegues?", "lhe dizia: Saulo, Saulo, por que me persegues?");   /* 45-ACT 9:4: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "a causa porque estais aqui?", "a causa por que estais aqui?");   /* 45-ACT 10:21: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "dizendo: Homens, porque fazeis essas", "dizendo: Homens, por que fazeis essas");   /* 45-ACT 14:15: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Agora, pois, porque tentais a", "Agora, pois, por que tentais a");   /* 45-ACT 15:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Senhor, se acaso o pudessem", "Senhor, se porventura o pudessem");   /* 45-ACT 17:27: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "com duas cadeias. e lhe", "com duas cadeias, e lhe");   /* 45-ACT 21:33: varredura NT ponto seguido de minúscula no meio da frase (erro. */
+    substituir_texto(texto, "me dizia: Saulo, Saulo, porque me persegues?", "me dizia: Saulo, Saulo, por que me persegues?");   /* 45-ACT 22:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "E agora porque te deténs?", "E agora por que te deténs?");   /* 45-ACT 22:16: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "dizia: Saulo, Saulo, porque me persegues? Dura", "dizia: Saulo, Saulo, por que me persegues? Dura");   /* 45-ACT 26:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "glória sua, porque sou ainda", "glória sua, por que sou ainda");   /* 46-ROM 3:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Cristo; se acaso com ele", "Cristo; se porventura com ele");   /* 46-ROM 8:17: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "tristeza e continua dor no", "tristeza e contínua dor no");   /* 46-ROM 9:2: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+    substituir_texto(texto, "Dir-me-ás então: Porque se queixa ele ainda? Porque, quem", "Dir-me-ás então: Por que se queixa ele ainda? Porquanto, quem");   /* 46-ROM 9:19: varredura NT Uso dos porquês: "por que" = por qual razão, em pe | volta 'porquanto': aqui 'porque' seria lido 'por que'. Decisão do dono. */
+    substituir_texto(texto, "a formou: Porque me fizeste", "a formou: Por que me fizeste");   /* 46-ROM 9:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Mas tu, porque julgas a teu irmão? Ou tu, também, porque desprezas a", "Mas tu, por que julgas a teu irmão? Ou tu, também, por que desprezas a");   /* 46-ROM 14:10: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Júlia, a Nereo e a", "Júlia, a Nereu e a");   /* 46-ROM 16:15: varredura NT idem (-eo→-eu como Alfeu, Zebedeu, Lebeu, Tadeu). */
+    substituir_texto(texto, "Eu, Tercio, que esta", "Eu, Tércio, que esta");   /* 46-ROM 16:22: varredura NT Acordo Ortográfico 1990 (Decreto 6.583/2008) https. */
+    substituir_texto(texto, "o recebeste, porque te glorias,", "o recebeste, por que te glorias,");   /* 47-1CO 4:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "os outros. Porque não sofreis antes a injustiça? Porque não sofreis", "os outros. Por que não sofreis antes a injustiça? Por que não sofreis");   /* 47-1CO 6:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "sobre vós, porque não mais", "sobre vós, por que não mais");   /* 47-1CO 9:12: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "outro. Pois porque há de", "outro. Pois por que há de");   /* 47-1CO 10:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "graça participo, porque sou blasfemado", "graça participo, por que sou blasfemado");   /* 47-1CO 10:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "ressuscitam? Pois porque se batizam", "ressuscitam? Pois por que se batizam");   /* 47-1CO 15:29: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "Porque estamos nós também", "Por que estamos nós também");   /* 47-1CO 15:30: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "como judeu, porque obrigas os", "como judeu, por que obrigas os");   /* 49-GAL 2:14: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "a circuncisão, porque serei pois", "a circuncisão, por que serei pois");   /* 49-GAL 5:11: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "do mundo, porque vos carregam", "do mundo, por que vos carregam");   /* 52-COL 2:20: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    substituir_texto(texto, "resistem, se acaso Deus lhes", "resistem, se porventura Deus lhes");   /* 56-2TI 2:25: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "ao amado Filemon, nosso", "ao amado Filemom, nosso");   /* 58-PHM 1:1: varredura NT consistência interna: o nome do livro no próprio a. */
+    substituir_texto(texto, "pois que, acaso, deixada", "pois que, porventura, deixada");   /* 59-HEB 4:1: volta 'porventura': a frase não é pergunta. Decisão do dono. */
+    substituir_texto(texto, "me disse: Porque te admiras?", "me disse: Por que te admiras?");   /* 67-REV 17:7: varredura NT Uso dos porquês: "por que" = por qual razão, em pe. */
+    /* 01/12/2026 - palavra inteira: a forma de hoje está errada em TODAS as ocorrências da Bíblia
+       (o número no fim é quantas vezes ela aparece hoje). */
+    substituir_palavra_inteira(texto, "Anatema", "Anátema");   /* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_palavra_inteira(texto, "Betharan", "Betaran");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "Ferezeo", "Ferezeu");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "Girgaseo", "Girgaseu");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "Manasses", "Manassés");   /* 11x; varredura AT Uniformizar com a forma que o kernel já usa no res. */
+    substituir_palavra_inteira(texto, "Timeo", "Timeu");   /* 1x; varredura NT ditongo tônico final escreve-se -eu (Formulário 19. */
+    substituir_palavra_inteira(texto, "afarsachitas", "afarsaquitas");   /* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "anameos", "anameus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "anatema", "anátema");   /* 22x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_palavra_inteira(texto, "archeos", "arqueus");   /* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+    substituir_palavra_inteira(texto, "archevitas", "arquevitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "archita", "arquita");   /* 5x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "arkeos", "arqueus");   /* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+    substituir_palavra_inteira(texto, "arruine", "arruíne");   /* 1x; varredura AT Formulário 1943, Acentuação, regra 4.ª (i e u tôni. */
+    substituir_palavra_inteira(texto, "arvadeos", "arvadeus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "asdodeo", "asdodeu");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "aveos", "aveus");   /* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "becheritas", "bequeritas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "benção", "bênção");   /* 23x; varredura AT Formulário Ortográfico 1943, Acentuação, regra 11.. */
+    substituir_palavra_inteira(texto, "caftoreos", "caftoreus");   /* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "casluchros", "caslucros");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "chemarins", "quemarins");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "chereteos", "quereteus");   /* 9x; varredura AT Formulário 1943, itens 15 e 26. */
+    substituir_palavra_inteira(texto, "cheretitas", "queretitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "chiprio", "cíprio");   /* 1x; varredura NT idem Atos 11:20; Priberam. */
+    substituir_palavra_inteira(texto, "chiprios", "cíprios");   /* 1x; varredura NT ch com som de k → c (Formulário Ortográfico 1943 /. */
+    substituir_palavra_inteira(texto, "chiteos", "quiteus");   /* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+    substituir_palavra_inteira(texto, "daneos", "daneus");   /* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "edumeo", "edumeu");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "efrateos", "efrateus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "ekroneo", "ecroneu");   /* 1x; varredura AT Formulário 1943, itens 15 e 26. */
+    substituir_palavra_inteira(texto, "emeos", "emeus");   /* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "estaoleos", "estaoleus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "ferezeo", "ferezeu");   /* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "ferezeos", "ferezeus");   /* 10x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "galbano", "gálbano");   /* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_palavra_inteira(texto, "gazeo", "gazeu");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "gesureos", "gesureus");   /* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "geteos", "geteus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "gibleos", "gibleus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "girgaseos", "girgaseus");   /* 5x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "hachmonita", "hacmonita");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "hamateos", "hamateus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "hanochitas", "hanoquitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "helekitas", "helequitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "idumeas", "idumeias");   /* 1x; varredura AT AO 1990, Base IX, 3.º (sem acento no ditongo ei/oi. */
+    substituir_palavra_inteira(texto, "jachinitas", "jaquinitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "jebuzeos", "jebuseus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "jerahmeleos", "jerahmeleus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "jetreos", "jetreus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "korahita", "corahita");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "korahitas", "corahitas");   /* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "lehabeos", "lehabeus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "lisonjeam", "lisonjeiam");   /* 1x; varredura AT Conjugação de semear (eles semeiam). */
+    substituir_palavra_inteira(texto, "ludeos", "ludeus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "maacateos", "maacateus");   /* 3x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "maachatita", "maacatita");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "maachatitas", "maacatitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "machiritas", "maquiritas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "malchielitas", "malquielitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "mecheratita", "mequeratita");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "meuneos", "meuneus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "misraeos", "misraeus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "múltiplice", "multíplice");   /* 1x; varredura AT AO 1990, Base XI (proparoxítonas sempre acentuadas. */
+    substituir_palavra_inteira(texto, "naftuheos", "naftuheus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "nefuseos", "nefuseus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "netineos", "netineus");   /* 18x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "patruseos", "patruseus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "peleteos", "peleteus");   /* 7x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "puteos", "puteus");   /* 4x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "rechabitas", "recabitas");   /* 4x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "rezes", "reses");   /* 5x; varredura AT Dicionário VERO pt_BR (Hunspell do LibreOffice) ht. */
+    substituir_palavra_inteira(texto, "scita", "cita");   /* 1x; varredura NT Priberam "cita: natural da Cítia". */
+    substituir_palavra_inteira(texto, "sechenitas", "sequenitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "semeam", "semeiam");   /* 1x; varredura AT Conjugação de semear (eles semeiam). */
+    substituir_palavra_inteira(texto, "sineos", "sineus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "suchitas", "suquitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "sumateos", "sumateus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "susanchitas", "susanquitas");   /* 1x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "tekoita", "tecoita");   /* 3x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "tekoitas", "tecoitas");   /* 2x; varredura AT Formulário 1943, item 15 (ch gutural → qu/c; ph →. */
+    substituir_palavra_inteira(texto, "zamzumeos", "zamzumeus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "zemareos", "zemareus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "zidonias", "zidônias");   /* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+    substituir_palavra_inteira(texto, "zidonios", "zidônios");   /* 1x; varredura AT AO 1990, Base IX/XI (paroxítonas terminadas em dit. */
+    substituir_palavra_inteira(texto, "zifeos", "zifeus");   /* 2x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
+    substituir_palavra_inteira(texto, "zorateos", "zorateus");   /* 1x; varredura AT Formulário 1943, item 26 (ditongo oral tônico com. */
 }
 
 void limpar_texto_verso(const char *origem, char *destino) {
@@ -5321,7 +5613,11 @@ void limpar_texto_verso(const char *origem, char *destino) {
                     if (origem[j] == ')') j++;
                 }
 
-                if (pos > 0 && destino[pos - 1] == ' ' && origem[j] == ' ') {
+                /* 01/12/2026: o espaço depois da nota também sai no começo do versículo
+                   ("**9** [^nota] E o" dava " E o") e depois de "(" ("([^nota] Falo" dava
+                   "( Falo", Rm 3:5, Ap 2:9). Só some espaço; nenhuma letra muda.
+                   Antes: if (pos > 0 && destino[pos - 1] == ' ' && origem[j] == ' ') */
+                if ((pos == 0 || destino[pos - 1] == ' ' || destino[pos - 1] == '(') && origem[j] == ' ') {
                     j++;
                 }
 
